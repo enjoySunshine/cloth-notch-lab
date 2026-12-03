@@ -1,0 +1,15 @@
+{
+  "name": "cloth-notch-lab",
+  "version": "1.0.0",
+  "description": "Cut one lamp cloth out of another",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/helpers": "7.5.1",
+    "@turf/meta": "7.5.1",
+    "polyclip-ts": "0.16.8"
+  }
+}
